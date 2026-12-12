@@ -1,0 +1,25 @@
+*{
+    box-sizing: border-box;
+}
+
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+
+}
+
+h1, h2, h3{
+    font-family: "Cormorant", serif;
+    font-weight: bold;
+}
+
+p{
+    font-family: "Open Sans", sans-serif;
+}
+
+a{
+    text-decoration: none;
+}
+img{
+    max-width: 100%;
+}
