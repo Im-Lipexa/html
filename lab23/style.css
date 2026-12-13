@@ -75,15 +75,52 @@ header{
 .login {
 }
 .hero-wrapper {
-    background-image: url('img/hero.png')
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-image:   linear-gradient(rgba(29, 47, 48, 0.7), rgba(29, 47, 48, 0.7)), url('img/hero.png');
+    
 }
 .hero{
-
+    width: 1440px;
+    height: 500px;
 }
 .hero-info {
+    padding: 115px 0;
+    width: 688px;
 }
+.hero-info h1{
+    padding-bottom: 16px;
+    color: white;
+    font-family: "Cormorant", serif;
+    font-size: 60px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 100%
+}
+.hero-info p{
+    padding-bottom: 24px;
+    color: white;
+    font-family: "Open Sans", sans-serif;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 150%;
+}
+
 .exp-link {
+    display: inline-flex;
+    font-family: "Open Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: #BAE249;
+    gap: 8px;
+    transition: all 700ms ease-in-out;
 }
+.exp-link:hover{
+    font-size: 20px;
+}
+
+
 .class-container {
 }
 .card {
