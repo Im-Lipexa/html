@@ -1,5 +1,7 @@
 *{
     box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
 
 .container{
@@ -23,19 +25,60 @@ a{
 img{
     max-width: 100%;
 }
-.container {
+header{
+    background-color: #1D2F30;
 }
 .shapka {
+    display: flex;
+    text-align: center;
+    justify-content: space-between;
+    padding: 20px 0;
 }
-.logo {
+.shapka>a{
+    cursor: pointer;
+    width: 65px;
+    height: 20px;
 }
+.shapka ul{
+    display: flex;
+    list-style: none;
+    gap: 64px;
+}
+.shapka ul li{
+    font-family: "Open Sans";
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 150%;
+}
+.shapka ul li a{
+    color: white;
+    transition: all 500ms ease;
+}
+.shapka ul li a:hover{
+    color: gray;
+    border-bottom: solid 3px rgb(5, 48, 5);
+}
+
 .user-actions {
+    display: flex;
+    gap: 64px;
+
+}
+.user-actions button{
+    cursor: pointer;
+    background-color: transparent;
+    border: none;
 }
 .search {
+
 }
 .login {
 }
-.hero {
+.hero-wrapper {
+    background-image: url('img/hero.png')
+}
+.hero{
+
 }
 .hero-info {
 }
