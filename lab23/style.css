@@ -73,11 +73,6 @@ header{
     background-color: transparent;
     border: none;
 }
-.search {
-
-}
-.login {
-}
 .hero-wrapper {
     background-size: cover;
     background-repeat: no-repeat;
@@ -235,15 +230,17 @@ header{
 .new {
     display: flex;
     gap:30px;
+    margin-bottom: 60px;
 }
 .new-h2{
+    margin-top: 60px;
     color: white;
     font-family: Cormorant;
     font-style: italic;
     font-weight: 700;
     line-height: 100%;
     font-size: 48px;
-    margin-bottom: 30px;
+    margin-bottom: 46px;
 }
 .flowers-new {
     flex:3;
@@ -254,6 +251,12 @@ header{
     background-color: #BAE249;
     max-width: 830px;
     padding: 16px;
+}
+.flowers-new {
+    
+}
+.vse-flowers {
+
 }
 .about-new h3{
     color: #1D2F30;
@@ -284,4 +287,92 @@ header{
     cursor: pointer;
     background-color: transparent;
     border: none;
+}
+.new-h2 {
+    color:white;
+    font-family: Cormorant;
+    font-style: italic;
+    font-weight: 700;
+    line-height: 100%;
+    font-size: 48px;
+}
+.wallpaper-help{
+    background-image: linear-gradient(rgba(29, 47, 48, 0.7), rgba(29, 47, 48, 0.7)),url('img/forfotter.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.help-h2 {
+    padding-top: 60px;
+    color: white;
+    font-size: 48px;
+    font-style: italic;
+    font-weight: 700;
+    line-height: 100%;
+    font-family: Cormorant;
+}
+.help-p {
+    margin-top: 16px;
+    margin-bottom: 24px;
+    color: white;
+    font-family: "Open Sans";
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 150%;
+}
+.help-form {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+
+}
+.form-input {
+    color: grey;
+    width: 350px;
+    align-items: center;
+    height: 45px;
+    padding-left: 16px;
+    font-family: "Open Sans";
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 150%
+
+}
+.form-btn {
+    background-color: #BAE249;
+    width: 145px;
+    height: 45px;
+    padding: 20.5px 59px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    cursor: pointer;
+    font-family: "Open Sans";
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    color:#0B1919;
+    margin-bottom: 60px;
+    border: none;
+
+}
+.social-wallpaper{
+    background-color: #0B1919;
+}
+.social {
+    padding: 18px 0;
+    display: flex; 
+    justify-content: center;
+    text-align: center;
+    gap: 30px;
+
+
+}
+.copy {
+    padding: 5px;
+    color: grey;
+    text-align: center;
+
 }
