@@ -253,11 +253,60 @@ header{
     padding: 16px;
 }
 .flowers-new {
-    
+    position: relative;
+    width: 825px;
+    height: 493px;
+    background-color: #0B1919;
+    flex-shrink: 0;
 }
-.vse-flowers {
 
+.artifact-item {
+    position: absolute;
 }
+
+.artifact-item img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.art-badge {
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    border: 1px solid #899D9D;
+    border-radius: 50%;
+    color: #899D9D;
+    font-family: "Cormorant", serif;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1;
+    white-space: nowrap;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.item-1 { top: 20px; left: 20px; }
+.item-1 .art-badge { bottom: -18px; left: 0; }
+
+.item-2 { top: 20px; left: 195px; }
+.item-2 .art-badge { top: 0; right: -20px; left: auto; bottom: auto; }
+
+.item-3 { top: 45px; left: 410px; }
+.item-3 .art-badge { top: -25px; left: 95px; bottom: auto; }
+
+.item-4 { top: 185px; left: 20px; }
+.item-4 .art-badge { bottom: 35px; left: 140px; }
+
+.item-5 { top: 190px; left: 315px; }
+.item-5 .art-badge { bottom: 5px; right: 15px; left: auto; }
+
+.item-6 { top: 190px; left: 480px; }
+.item-6 .art-badge { top: -15px; right: 0; left: auto; }
+
+.item-7 { top: 190px; left: 700px; }
+.item-7 .art-badge { bottom: 5px; right: -15px; left: auto; }
+
 .about-new h3{
     color: #1D2F30;
     font-family: Cormorant;
